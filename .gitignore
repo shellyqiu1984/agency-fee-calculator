@@ -1,0 +1,6 @@
+.build/
+.package/
+.github-publish/
+dist/*.rar
+dist/*.log
+*.user
